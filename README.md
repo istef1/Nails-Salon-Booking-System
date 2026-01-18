@@ -21,7 +21,7 @@ Interfață utilizator intuitivă: Crearea unor fluxuri de lucru separate pentru
 ## Arhitectura
 
 
-<img width="788" height="486" alt="image" src="[C:\Users\user\Downloads\Code_Generated_Image](https://github.com/Programare-III-2025-2026/p3-proiect-gr4-stefana09/commit/9ea23f9399006c681cc6c4646f2d0b1c5fd54025#diff-9e5233b9f67d93214cb66c788ef0b8cd16c8da0b85697786a91950807040beed)" />
+![Diagrama UML Clase](diagrama_UML.png)
 
 
 ## Functionalitati/Exemple utilizare
