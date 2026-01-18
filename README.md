@@ -21,17 +21,17 @@ Interfață utilizator intuitivă: Crearea unor fluxuri de lucru separate pentru
 ## Arhitectura
 
 
-<img width="788" height="486" alt="image" src="C:\Users\user\Downloads\Code_Generated_Image" />
+<img width="788" height="486" alt="image" src="[C:\Users\user\Downloads\Code_Generated_Image](https://github.com/Programare-III-2025-2026/p3-proiect-gr4-stefana09/commit/9ea23f9399006c681cc6c4646f2d0b1c5fd54025#diff-9e5233b9f67d93214cb66c788ef0b8cd16c8da0b85697786a91950807040beed)" />
 
 
 ## Functionalitati/Exemple utilizare
 Aplicația oferă funcționalități distincte pentru cele două tipuri de utilizatori:
-- Gestionare Programări (Nail Tech/Admin): Administratorul poate adăuga sloturi libere în calendar, poate aproba sau respinge cererile de programare și poate vizualiza detaliile încărcate de clientă.
-- Solicitare Programare (Client): Clienta vizualizează calendarul, alege un slot liber și introduce cuvinte cheie (ex: "nuntă", "sclipici") pentru a primi sugestii.
-- Facilitate AI & Pinterest: Sistemul generează automat link-uri către Pinterest bazate pe preferințele clientei.
-- Analiza Morfologică a Mâinii (AI): Sistemul integrează o metodă de procesare a imaginilor care analizează proporțiile mâinii clientei. Pe baza acestei analize, AI-ul clasifică automat tipul de mână și recomandă forma optimă a unghiilor (ex: migdală pentru degete subțiri sau ovală pentru degete scurte).
-- Sistem de Loialitate: Incrementarea automată a numărului de vizite în baza de date MySQL la fiecare programare finalizată, oferind reduceri la un prag stabilit.
-= Încărcare Imagine: Clienta poate încărca o poză cu mâna sau modelul dorit pentru previzualizarea tehnicianului.
+- **Gestionare Programări**(Nail Tech/Admin): Administratorul poate adăuga sloturi libere în calendar, poate aproba sau respinge cererile de programare și poate vizualiza detaliile încărcate de clientă.
+- **Solicitare Programare** (Client): Clienta vizualizează calendarul, alege un slot liber și introduce cuvinte cheie (ex: "nuntă", "sclipici") pentru a primi sugestii.
+- **Facilitate AI & Pinterest**: Sistemul generează automat link-uri către Pinterest bazate pe preferințele clientei.
+- **Analiza Morfologică a Mâinii** (AI): Sistemul integrează o metodă de procesare a imaginilor care analizează proporțiile mâinii clientei. Pe baza acestei analize, AI-ul clasifică automat tipul de mână și recomandă forma optimă a unghiilor (ex: migdală pentru degete subțiri sau ovală pentru degete scurte).
+- **Sistem de Loialitate**: Incrementarea automată a numărului de vizite în baza de date MySQL la fiecare programare finalizată, oferind reduceri la un prag stabilit.
+- **Încărcare Imagine**: Clienta poate încărca o poză cu mâna sau modelul dorit pentru previzualizarea tehnicianului.
 
 ### Resurse
 Markdown Guide, [Online] Available: https://www.markdownguide.org/basic-syntax/ [accesed: Mar 14, 1706]
